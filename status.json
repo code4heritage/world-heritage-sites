@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repo": "world-heritage-sites",
-  "checked_date": "2026-12-14",
+  "checked_date": "2026-12-21",
   "accessed_date": "2026-09-28",
   "changed": false,
   "records": 21,
-  "run_url": "https://github.com/code4heritage/heritage-crawler/actions/runs/49234462982"
+  "run_url": "https://github.com/code4heritage/heritage-crawler/actions/runs/50679257446"
 }
